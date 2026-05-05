@@ -1,0 +1,7 @@
+id,name,city,salary,age,date,skills,gender
+7,Charlie,Pune,4000,35,2025-01-05,Python|,M
+11,Grace,,6000,29,2025-01-20,"",F
+6,Alice,Goa,5000,25,2025-01-01,Python|SQL,M
+14,Judy,Goa,5000,26,2025-01-30,Python,F
+1,Alice,Goa,5000,25,2025-01-01,Python|SQL,M
+3,Bob,Delhi,3000,30,2025-01-01,C++,M

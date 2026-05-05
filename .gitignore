@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Path for unnecessary output files
+data/processed/cleaned_data_csv/.*
+data/processed/cleaned_data_parquet/.*
+data/processed/cleaned_data_csv/_*
+data/processed/cleaned_data_parquet/_*
