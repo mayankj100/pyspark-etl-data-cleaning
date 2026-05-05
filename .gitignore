@@ -4,6 +4,11 @@ __pycache__/
 *.pyo
 *.pyd
 
+# Virtual environment
+venv/
+env/
+.venv/
+
 # VS Code settings
 .vscode/
 
